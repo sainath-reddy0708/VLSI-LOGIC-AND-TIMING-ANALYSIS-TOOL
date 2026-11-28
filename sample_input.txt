@@ -1,0 +1,16 @@
+
+# VLSI Logic and Timing Analysis Tool
+# Format: INPUT name value arrival_time
+# Format: GATE name type delay input1 input2
+# Format: OUTPUT name required_time
+
+INPUT A 1 0
+INPUT B 1 0
+INPUT C 0 0
+
+GATE G1 AND 2.0 A B
+GATE G2 OR 1.5 B C
+GATE G3 XOR 2.5 G1 G2
+GATE G4 NOT 1.0 G3
+
+OUTPUT G4 8.0
